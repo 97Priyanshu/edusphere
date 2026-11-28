@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-error': '#ffffff', 'error-container': '#ffdad6', 'surface-container-high': '#e2e7ff', 'on-primary-fixed-variant': '#444173', 'tertiary-container': '#331d00', 'primary-fixed': '#e3dfff', 'on-primary-fixed': '#181445', 'surface-bright': '#faf8ff', 'tertiary-fixed-dim': '#ffb95f', 'surface-dim': '#d2d9f4', 'on-tertiary-container': '#c07a00', 'on-tertiary': '#ffffff', 'surface-container-highest': '#dae2fd', 'secondary-container': '#316bf3', 'on-primary-container': '#8683ba', 'surface-container-low': '#f2f3ff', 'primary-container': '#1e1b4b', 'surface': '#faf8ff', 'outline-variant': '#c8c5d0', 'on-error-container': '#93000a', 'on-tertiary-fixed': '#2a1700', 'on-secondary-container': '#fefcff', 'outline': '#787680', 'tertiary': '#140900', 'inverse-surface': '#283044', 'surface-container': '#eaedff', 'on-secondary': '#ffffff', 'secondary': '#0051d5', 'on-tertiary-fixed-variant': '#653e00', 'background': '#faf8ff', 'on-primary': '#ffffff', 'surface-variant': '#dae2fd', 'inverse-on-surface': '#eef0ff', 'tertiary-fixed': '#ffddb8', 'on-background': '#131b2e', 'primary-fixed-dim': '#c4c1fb', 'error': '#ba1a1a', 'on-secondary-fixed-variant': '#003ea8', 'inverse-primary': '#c4c1fb', 'on-secondary-fixed': '#00174b', 'surface-container-lowest': '#ffffff', 'on-surface-variant': '#47464f', 'secondary-fixed': '#dbe1ff', 'on-surface': '#131b2e', 'primary': '#070235', 'surface-tint': '#5b598c', 'secondary-fixed-dim': '#b4c5ff' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-xs': '0.25rem', 'margin': '1rem', 'space-xl': '2rem', 'space-md': '1rem', 'space-lg': '1.5rem', 'space-sm': '0.5rem', 'margin-lg': '1.25rem', 'gutter': '1rem', 'gutter-sm': '0.75rem' }, fontFamily: { 'headline-lg': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'label-md': ['Inter'], 'label-sm': ['Inter'], 'body-md': ['Plus Jakarta Sans'], 'title-lg': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'title-md': ['Plus Jakarta Sans'], 'label-lg': ['Inter'], 'headline-md': ['Plus Jakarta Sans'] }, fontSize: { 'headline-lg': ['30px', { lineHeight: '38px', fontWeight: '800' }], 'headline-sm': ['20px', { lineHeight: '28px', fontWeight: '700' }], 'label-md': ['11px', { lineHeight: '16px', fontWeight: '600' }], 'label-sm': ['10px', { lineHeight: '14px', fontWeight: '700' }], 'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }], 'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }], 'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }], 'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }], 'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }], 'label-lg': ['13px', { lineHeight: '18px', fontWeight: '600' }], 'headline-md': ['24px', { lineHeight: '32px', fontWeight: '700' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(19,27,46,0.04)] pt-safe"><div class="flex items-center justify-between px-margin h-6 text-on-surface select-none"><span class="font-label-md text-label-md text-on-surface font-semibold tracking-tight">9:41 AM</span><div class="flex items-center gap-space-xs text-on-surface"><span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span><span class="font-label-sm text-label-sm font-bold">5G</span><span class="material-symbols-outlined text-[15px]">wifi</span><span class="material-symbols-outlined text-[17px] rotate-90">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="EduSphere Emblem Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDNI0SxKQar_vbSBtrjLTLdbwymdwToK3aRStt47WRBa77EV4SVnIfSnK5aaYA7P_2xe0-dGqnjsewF3nsGrC4YaZUzLlJ_YjTjOFsM6RxZu0XE_-JW6J9drVWCMnXjQKZBK4Tcqcp1RVIfAqRXvkxdjF9uS4BzmpOX5pOUTjYtsxQGUevrinH-78xbaR4LYpmMLbppLARK4oUlTW-WIZr1ANL54PkPxVpjOSAUOItk"/><div class="flex flex-col min-w-0"><span class="font-title-lg text-title-lg font-bold tracking-tight text-primary leading-tight truncate">EduSphere</span><span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider truncate">Home</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(0,81,213,0.15)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO78bSdiALbwHhDJ3wOsCb-nMjuUHUwFaYEuzPXmmwSnP1-nFdYD1Oz97ITeI70wP8GaM0Sx3GI0J6Aa2LnHHaD4ZdczBS73K-I_WhYjWft0DqQ9JghrRsQAJn1dx9Egt7ACyqbIjjfFRpDtr6wS-o0RNCP6bdVBodrr8kp3WqIt9sWHEeXZWWjlI3PG_s71rt4ElX6Tsl1f6nPD2GB4-T3dSWn2H94G5R_pehtjU"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-[88px] pb-24 bg-surface"><div class="flex flex-col w-full px-margin space-y-space-md">
+<!-- Top Profile Card -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-md">
+<div class="absolute -right-12 -top-12 w-36 h-36 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="absolute -left-10 -bottom-10 w-28 h-28 bg-tertiary-fixed/30 rounded-full blur-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-sm">
+<!-- Greeting and Avatar Strip -->
+<div class="flex items-start justify-between">
+<div class="space-y-0.5">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px]">event</span>
+<span>Thursday, 17 Oct 2024</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-primary flex items-center gap-1.5 pt-1">
+            Good Morning, Aarav! <span class="text-[20px] select-none">👋</span>
+</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium">
+            Class 10 - Section A <span class="text-outline-variant">•</span> Roll No: 24 <span class="text-outline-variant">•</span> <span class="bg-secondary-fixed text-secondary px-1.5 py-0.5 rounded text-[10px] font-bold">CBSE</span>
+</p>
+</div>
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm ring-0" data-alt="Vibrant studio portrait of a bright Indian male high school student wearing a crisp navy school uniform badge with warm confident smile against clean bright educational background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtTPLUfUrTfuUet7Zyf6dY2xVUBgYeSK0MWNuAJYnutiS5jb1kR3yQkqqY0ratei2Asb_cQqGX0S5Dqcly77QkxRE2dQ33SmeSw8k_b3GxGIXLSsd_uo6PBnMhDVCqG6bETWwGGm3-xXA_LyUxY2GoBJx2VZN68aDlvaLzmSpE1GUEVoXp_FfGg6Myu4QOw17GHirBDGwdFFx9qdrEGfL3LIJlBMa3tEtf-NslGbM"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 rounded-full ring-2 ring-surface-container-lowest"></span>
+</div>
+</div>
+<!-- Quick Academic Vital Metric Chips -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<!-- Attendance Metric -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Attend</span>
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+</div>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-title-md text-title-md font-bold text-primary">94.2%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1 mt-1.5 overflow-hidden">
+<div class="bg-emerald-600 h-1 rounded-full" style="width: 94.2%;"></div>
+</div>
+</div>
+<!-- Next Exam Metric -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Exam</span>
+<span class="material-symbols-outlined text-secondary text-[14px]">timer</span>
+</div>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-title-md text-title-md font-bold text-secondary">6 Days</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Sci Term 1</span>
+</div>
+<!-- Class Rank Metric -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Rank</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-title-md text-title-md font-bold text-primary">3rd</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 42</span>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-700 font-semibold truncate">Top 10%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Urgent Action / Fee Alert Banner -->
+<section class="bg-tertiary-container text-on-tertiary rounded-xl p-space-md shadow-md relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-tertiary-fixed-dim/10 rounded-full pointer-events-none"></div>
+<div class="flex items-start justify-between gap-space-sm relative z-10">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim flex items-center justify-center text-tertiary-container flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex items-center gap-1.5">
+<span class="bg-tertiary-fixed text-tertiary-container font-label-sm text-label-sm uppercase px-1.5 py-0.5 rounded font-bold">Term 2 Fee</span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim font-medium">Due: Oct 30</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-tertiary font-bold">₹12,500 Outstanding</h2>
+<p class="font-body-sm text-body-sm text-surface-container-high opacity-90">Includes Tuition, STEM Lab &amp; Activity charges.</p>
+</div>
+</div>
+</div>
+<div class="mt-3 pt-2.5 flex items-center justify-between border-t border-white/10 relative z-10">
+<div class="flex items-center gap-1.5 text-surface-container-high font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-emerald-400">verified_user</span>
+<span>Instant UPI &amp; Netbanking</span>
+</div>
+<button class="bg-tertiary-fixed-dim text-primary px-3.5 py-1.5 rounded-full font-label-lg text-label-lg font-bold shadow-sm active:scale-95 transition-transform flex items-center gap-1" type="button">
+        Pay Now
+        <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Quick Access Action Grid (3x2) -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md font-bold text-primary">Academic Hub</h2>
+<button class="font-label-md text-label-md text-secondary font-semibold hover:underline">Customize</button>
+</div>
+<div class="grid grid-cols-3 gap-2.5">
+<!-- Classes Card -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between active:scale-[0.98]" href="#">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary mb-2">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<div>
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface block">Classes</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Math, Sci, Eng</span>
+</div>
+</a>
+<!-- Attendance Card -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between active:scale-[0.98]" href="#">
+<div class="w-9 h-9 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-700 mb-2">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+</div>
+<div>
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface block">Attendance</span>
+<span class="font-label-sm text-label-sm text-emerald-700 font-semibold">94.2% Logged</span>
+</div>
+</a>
+<!-- Library Card -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between active:scale-[0.98]" href="#">
+<div class="w-9 h-9 rounded-lg bg-indigo-100 flex items-center justify-center text-primary-container mb-2">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+</div>
+<div>
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface block">Library</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">NCERT &amp; Digital</span>
+</div>
+</a>
+<!-- Fees Card with Warning/Amber Badge -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between relative overflow-hidden active:scale-[0.98]" href="#">
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+<div class="w-9 h-9 rounded-lg bg-amber-100 flex items-center justify-center text-amber-700 mb-2">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface">Fees</span>
+<span class="bg-amber-100 text-amber-800 font-label-sm text-[9px] px-1 rounded font-bold">DUE</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">₹12,500 due</span>
+</div>
+</a>
+<!-- Results & Marks -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between active:scale-[0.98]" href="#">
+<div class="w-9 h-9 rounded-lg bg-purple-100 flex items-center justify-center text-purple-700 mb-2">
+<span class="material-symbols-outlined text-[20px]">grade</span>
+</div>
+<div>
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface block">Results</span>
+<span class="font-label-sm text-label-sm text-purple-700 font-semibold">Term 1: 91.8%</span>
+</div>
+</a>
+<!-- Homework Submissions -->
+<a class="bg-surface-container-lowest p-3 rounded-xl shadow-sm hover:shadow transition-all flex flex-col justify-between relative active:scale-[0.98]" href="#">
+<div class="w-9 h-9 rounded-lg bg-rose-100 flex items-center justify-center text-rose-700 mb-2">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+</div>
+<div>
+<div class="flex items-center gap-1">
+<span class="font-title-md text-[14px] leading-tight font-bold text-on-surface">Homework</span>
+<span class="bg-rose-100 text-rose-700 font-label-sm text-[9px] px-1 rounded-full font-bold">2</span>
+</div>
+<span class="font-label-sm text-label-sm text-rose-600 font-medium">Pending Tasks</span>
+</div>
+</a>
+</div>
+</section>
+<!-- Today's Schedule / Timetable Section -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md font-bold text-primary">Today's Timetable</h2>
+<span class="bg-secondary-fixed text-secondary font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full">Day Order 4</span>
+</div>
+<a class="font-label-md text-label-md text-secondary font-semibold flex items-center" href="#">
+        Full Week <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Timetable Timeline Carousel / Stack -->
+<div class="space-y-2">
+<!-- Period 3: In Progress -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative pl-4 overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary"></div>
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<span class="bg-rose-100 text-rose-700 font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-rose-600 animate-pulse"></span>
+              In Progress
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">10:15 AM - 11:00 AM</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded text-on-surface font-semibold">Room 204</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Period 3: Advanced Mathematics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">person</span>
+              Mr. Rajesh Verma <span class="text-outline-variant">•</span> Trigonometric Identities
+            </p>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+</div>
+</div>
+</div>
+<!-- Period 4: Upcoming -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative pl-4 opacity-95">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-emerald-500"></div>
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">11:15 AM - 12:00 PM</span>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded text-on-surface font-semibold">Science Lab 2</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Period 4: Physics Practical Lab</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-emerald-600">biotech</span>
+              Dr. Neha Kulkarni <span class="text-outline-variant">•</span> Convex Lens Focal Length
+            </p>
+</div>
+<div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600">
+<span class="material-symbols-outlined text-[20px]">science</span>
+</div>
+</div>
+</div>
+<!-- Period 5: Later -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative pl-4 opacity-80">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-amber-500"></div>
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">12:45 PM - 01:30 PM</span>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded text-on-surface font-semibold">Classroom 10-A</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-bold text-primary">Period 5: English Literature</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-amber-600">menu_book</span>
+              Ms. Ananya Roy <span class="text-outline-variant">•</span> Julius Caesar Act III
+            </p>
+</div>
+<div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center text-amber-600">
+<span class="material-symbols-outlined text-[20px]">local_library</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pending Homework & Deadlines -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md font-bold text-primary">Pending Submissions</h2>
+<span class="bg-rose-500 text-white font-label-sm text-label-sm font-bold w-5 h-5 rounded-full flex items-center justify-center">2</span>
+</div>
+<a class="font-label-md text-label-md text-secondary font-semibold" href="#">View All</a>
+</div>
+<div class="space-y-2.5">
+<!-- Item 1: High Priority Due Tomorrow -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col space-y-2.5">
+<div class="flex items-start justify-between">
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm bg-indigo-50 text-secondary px-2 py-0.5 rounded font-bold">Mathematics</span>
+<span class="bg-amber-100 text-amber-800 font-label-sm text-label-sm font-bold px-2 py-0.5 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">alarm</span> Due Tomorrow, 5:00 PM
+              </span>
+</div>
+<h3 class="font-title-md text-title-md font-bold text-primary pt-1">Quadratic Equations Ex 4.3</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Complete Q1 to Q12 with full step workings in assignment note.</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">attachment</span> Attach handwritten scans
+          </span>
+<button class="bg-primary text-on-primary px-3 py-1.5 rounded-full font-label-md text-label-md font-semibold flex items-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[15px]">upload_file</span>
+            Submit PDF
+          </button>
+</div>
+</div>
+<!-- Item 2: Due Friday -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col space-y-2.5">
+<div class="flex items-start justify-between">
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded font-bold">Physics</span>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium px-2 py-0.5 rounded">
+                Due Friday, 11:59 PM
+              </span>
+</div>
+<h3 class="font-title-md text-title-md font-bold text-primary pt-1">Light &amp; Reflection Ray Diagrams</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ray diagram sheet for Concave and Convex mirror positions.</p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-rose-600 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">pending</span> Submission Pending
+          </span>
+<button class="bg-surface-container text-secondary hover:bg-secondary-fixed px-3 py-1.5 rounded-full font-label-md text-label-md font-semibold flex items-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[15px]">add_a_photo</span>
+            Add Draft
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- School Announcement Banner / Notice -->
+<section class="space-y-space-sm mb-4">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md font-bold text-primary">Notice Board</h2>
+<a class="font-label-md text-label-md text-secondary font-semibold" href="#">Archive</a>
+</div>
+<div class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-sm overflow-hidden flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm font-bold text-primary block leading-none">Principal's Desk</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Official Dispatch #304</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Today, 8:30 AM</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md font-bold text-primary">Annual Sports Meet &amp; Inter-School Athletic Trials</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Registrations for 100m sprint, relay, long jump, and badminton selections open this Friday at the Main Sports Pavilion. Physical fitness cards mandatory.
+        </p>
+</div>
+<!-- Athletic Notice Visual Strip -->
+<div class="relative h-24 w-full rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Energetic action shot of vibrant Indian school students running on track during athletics sports day in bright sunny outdoor stadium with school flags and teachers cheering in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwYEwjYVU3JTveBuzjEJ8sqvPcRSSLq9TGAjP8k9Fpkhciz-r70uuY_hyRQHup2YjHBcegULseMUQicSvd-9PmBuRk41YHJrgsnwZBR52e5aXKDNkSy3uN0LZXq-U0wl-t7cN6Y1JF9kBWwd46QNt0G-AAWTVEQRBRlfLEScQ-RHy-ATMMGLCzIVCPZR1kImRR9WRHEkzc5xjZwLUJ6-cV3g9Wn6gFhnIRgZk7tLw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-2.5">
+<span class="font-label-sm text-label-sm text-white font-medium">Pavilion Ground A • Trials Oct 22-24</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center -space-x-1.5">
+<div class="w-6 h-6 rounded-full bg-secondary text-white font-label-sm text-[10px] flex items-center justify-center font-bold">12A</div>
+<div class="w-6 h-6 rounded-full bg-primary text-white font-label-sm text-[10px] flex items-center justify-center font-bold">10A</div>
+<div class="w-6 h-6 rounded-full bg-emerald-600 text-white font-label-sm text-[10px] flex items-center justify-center font-bold">9B</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant pl-2.5">+140 Applied</span>
+</div>
+<button class="bg-surface-container hover:bg-secondary-fixed text-primary px-3.5 py-1.5 rounded-full font-label-md text-label-md font-bold flex items-center gap-1 transition-colors" type="button">
+          Read Notice
+          <span class="material-symbols-outlined text-[15px]">arrow_outward</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Micro-interactions and interactive haptic taps for student dashboard cards
+  document.querySelectorAll('button, a').forEach(elem => {
+    elem.addEventListener('click', function(e) {
+      // gentle ripple feedback simulation without heavy dependencies
+      this.classList.add('opacity-80');
+      setTimeout(() => this.classList.remove('opacity-80'), 150);
+    });
+  });
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(15,23,42,0.06)]" data-active-classes="text-secondary [&amp;&gt;div]:bg-secondary-fixed [&amp;&gt;div]:text-secondary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] transition-all text-secondary [&amp;&gt;div]:bg-secondary-fixed [&amp;&gt;div]:text-secondary font-semibold" data-path="home" href="#"><div class="flex items-center justify-center w-11 h-7 rounded-full transition-all"><span class="material-symbols-outlined text-[20px]">home</span></div><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="classes" href="#"><div class="flex items-center justify-center w-11 h-7 rounded-full transition-all"><span class="material-symbols-outlined text-[20px]">menu_book</span></div><span class="font-label-sm text-label-sm">Classes</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="library" href="#"><div class="flex items-center justify-center w-11 h-7 rounded-full transition-all"><span class="material-symbols-outlined text-[20px]">local_library</span></div><span class="font-label-sm text-label-sm">Library</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="schedule" href="#"><div class="flex items-center justify-center w-11 h-7 rounded-full transition-all"><span class="material-symbols-outlined text-[20px]">calendar_month</span></div><span class="font-label-sm text-label-sm">Schedule</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-all" data-path="profile" href="#"><div class="flex items-center justify-center w-11 h-7 rounded-full transition-all"><span class="material-symbols-outlined text-[20px]">account_circle</span></div><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>

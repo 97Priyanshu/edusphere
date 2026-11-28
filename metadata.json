@@ -1,0 +1,6 @@
+{
+  "name": "EduSphere",
+  "description": "Student academic portal for Class 10 CBSE students featuring daily timetables, enrolled classes, digital NCERT library, homework submissions, fee management, and smart student profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
